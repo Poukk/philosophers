@@ -123,16 +123,12 @@ bool	assign_forks(t_data *data)
 			data->philos[i].l_fork = &data->forks[0];
 			data->philos[i].r_fork = NULL;
 		}
-		else if (i % 2 == 0)
+		else
 		{
 			data->philos[i].l_fork = &data->forks[i];
 			data->philos[i].r_fork = &data->forks[(i + 1) % data->philo_count];
 		}
-		else
-		{
-			data->philos[i].l_fork = &data->forks[(i + 1) % data->philo_count];
-			data->philos[i].r_fork = &data->forks[i];
-		}
+
 		i++;
 	}
 	return (true);
