@@ -60,7 +60,7 @@ typedef struct s_philo
 	t_data			*data;
 }	t_philo;
 
-typedef struct s_data
+struct s_data
 {
 	int				philo_count;
 	long			time_to_die;
@@ -77,7 +77,7 @@ typedef struct s_data
 	t_philo			*philos;
 	pthread_t		monitor_thread;
 	bool			debug_mode;
-}	t_data;
+};
 
 typedef enum e_error
 {
